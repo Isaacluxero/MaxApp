@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+*.js.map
+*.d.ts.map
+
+# Expo
+.expo/
+apps/mobile/.expo/
+apps/mobile/dist/
+
+# iOS
+apps/mobile/ios/Pods/
+apps/mobile/ios/build/
+
+# k3s / docker
+infra/.kubeconfig

@@ -1,0 +1,25 @@
+{
+  "name": "@maxapp/api",
+  "version": "0.0.1",
+  "type": "module",
+  "main": "./src/index.ts",
+  "scripts": {
+    "dev": "node --import tsx/esm src/index.ts",
+    "build": "tsdown src/index.ts --format esm --dts"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.13.0",
+    "@maxapp/calculators": "workspace:*",
+    "@maxapp/db": "workspace:*",
+    "@maxapp/shared": "workspace:*",
+    "hono": "^4.6.0",
+    "jose": "^5.9.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsdown": "^0.12.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

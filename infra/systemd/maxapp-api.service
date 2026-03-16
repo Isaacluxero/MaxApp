@@ -1,0 +1,22 @@
+[Unit]
+Description=MaxApp API Server
+After=network.target postgresql.service
+
+[Service]
+Type=simple
+User=isaac-lucero
+WorkingDirectory=/home/isaac-lucero/Desktop/coding/MaxApp/packages/api
+EnvironmentFile=/etc/maxapp/api.env
+ExecStart=/usr/bin/node --import tsx/esm src/index.ts
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=maxapp-api
+
+# Security hardening
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
